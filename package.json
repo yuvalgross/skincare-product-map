@@ -1,0 +1,1 @@
+{"name":"skincare-map","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"@fontsource-variable/raleway":"6.0.0"}}
